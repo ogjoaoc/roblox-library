@@ -3,8 +3,15 @@ const int MOD = 1e9 + 7;
 // DEFINE INT LONG LONG PLMDS
 int fat[N], fati[N];
 
-// (a^b) % m em O(log b)
-// coloque o fexp
+int fexp(int a, int b) {
+    int res = 1;
+    while (b) {
+        if (b & 1) res = (res * a) % MOD;
+        a = (a * a) % MOD;
+        b >>= 1;
+    }
+    return res;
+}
 
 int inv(int n) { return fexp(n, MOD - 2); }
 
