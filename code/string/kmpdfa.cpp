@@ -28,3 +28,4 @@ struct KMPDFA {
         }
         return occ;
     }
+};
