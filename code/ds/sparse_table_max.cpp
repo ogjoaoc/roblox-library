@@ -1,7 +1,7 @@
 struct SparseTable {
     vector<int> a;
     vector<vector<int>> idx;
-    SparseTableMax(const vector<int>& arr) : a(arr) {
+    SparseTable(const vector<int>& arr) : a(arr) {
         int n = a.size(), K = __lg(n) + 1;
         idx.assign(K, vector<int>(n));
         iota(idx[0].begin(), idx[0].end(), 0);
